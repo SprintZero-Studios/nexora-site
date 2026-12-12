@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>03:00 · Nobody is on this floor · Nexora</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Nexora is the night shift for your busywork. Agents work your inbox, meetings, pipeline and reports while the office is dark, and hand you a brief in the morning.">
+<meta name="theme-color" content="#04060B">
+<meta property="og:title" content="Clock out. Nexora clocks in.">
+<meta property="og:description" content="The night shift for your busywork. By morning it's handled.">
+<meta property="og:image" content="/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=DM+Mono:wght@400;500&family=Doto:wght@600..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body data-page="lost" data-nav="night">
+<!--@nav hour="03:00" cta="/pricing#cta"-->
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<main id="main" class="night">
+<section class="page-head" data-hour="27" data-label="Lost" style="min-height:100svh;display:flex;align-items:center;padding-bottom:clamp(120px,14vw,200px)">
+  <div class="wrap">
+    <p class="sec-hour" data-reveal><span class="doto">03:00</span><span class="mono">Error 404 · Wrong floor</span></p>
+    <h1 class="display" data-split>Nobody is on<br>this floor.</h1>
+    <p class="lede" data-reveal style="margin-top:28px">The page you asked for is not here. The agents are still on shift downstairs.</p>
+    <p data-reveal style="margin-top:36px;display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-lamp" href="/" data-magnetic>Back to the lobby<svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <a class="btn btn-glass" href="/customers">See who is in tonight</a>
+    </p>
+  </div>
+</section>
+</main>
+
+<!--@footer-->
+
+<script type="module" src="/src/lost.js"></script>
+</body>
+</html>

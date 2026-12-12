@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pricing · Nexora</title>
+<meta name="description" content="Nexora pricing. You pay per person, never per task. Pro is $29 a seat, less than a dollar a night.">
+<meta name="theme-color" content="#04060B">
+<meta property="og:title" content="Less than a dollar a night.">
+<meta property="og:description" content="The night shift for your busywork. By morning it's handled.">
+<meta property="og:image" content="/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=DM+Mono:wght@400;500&family=Doto:wght@600..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body data-page="pricing" data-nav="day">
+<!--@nav hour="08:00" cta="#cta"-->
+<nav class="rail" aria-label="Jump to a section"></nav>
+
+<main id="main" class="day day-ground">
+
+<section class="page-head" data-hour="32" data-label="Pricing">
+  <div class="wrap page-head-row">
+    <div>
+      <p class="sec-hour" data-reveal><span class="doto">08:00</span><span class="mono">Pricing · Lights on</span></p>
+      <h1 class="display" data-split>Less than a dollar a night.</h1>
+      <p class="lede" data-reveal>You pay per person, never per task. The agents can run all night, every night, and the bill does not move.</p>
+    </div>
+    <div class="seg-side" data-reveal>
+      <div class="seg" role="group" aria-label="Billing period" data-billing>
+        <span class="seg-pill" aria-hidden="true"></span>
+        <button type="button" aria-pressed="true" data-period="m">Monthly</button>
+        <button type="button" aria-pressed="false" data-period="y">Yearly, 20% off</button>
+      </div>
+      <span class="mono">Prices in USD · Per seat</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Plans">
+  <div class="wrap">
+    <div class="plans">
+      <div class="plan" data-reveal>
+        <div class="punch mono"><span>Time card 01</span><span class="holes" aria-hidden="true"><i class="p"></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+        <p class="plan-name">Starter</p>
+        <p class="plan-sub">One night a week, to see what comes back.</p>
+        <p class="plan-price"><b class="display">$0</b><span>forever</span></p>
+        <p class="plan-note mono">Up to 3 people</p>
+        <ul><li>2 agents on shift</li><li>5 workflows</li><li>1,000 credits a month</li><li>Morning brief by email</li><li>20 integrations</li></ul>
+        <a class="btn btn-line btn-block" href="#cta">Start free</a>
+      </div>
+      <div class="plan plan-pro" data-reveal>
+        <div class="punch mono"><span>Time card 02 · Most teams</span><span class="holes" aria-hidden="true"><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i></span></div>
+        <p class="plan-name">Pro</p>
+        <p class="plan-sub">The full night shift, every night.</p>
+        <p class="plan-price"><b class="display">$<span data-price data-m="29" data-y="23">29</span></b><span>per seat, per month</span></p>
+        <p class="plan-note mono"><span data-bill>Billed monthly</span> · <span data-night>95</span>¢ a night</p>
+        <ul><li>Every agent, all night</li><li>Unlimited workflows</li><li>20,000 credits per seat</li><li>Morning brief in Slack, email or on the wall</li><li>500+ integrations, API and webhooks</li><li>Audit log kept for a year</li></ul>
+        <a class="btn btn-lamp btn-block" href="#cta" data-magnetic>Try Pro for 14 nights</a>
+      </div>
+      <div class="plan" data-reveal>
+        <div class="punch mono"><span>Time card 03</span><span class="holes" aria-hidden="true"><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i></span></div>
+        <p class="plan-name">Enterprise</p>
+        <p class="plan-sub">Your building, your rules, your models.</p>
+        <p class="plan-price"><b class="display">Custom</b></p>
+        <p class="plan-note mono">From 100 seats</p>
+        <ul><li>Everything in Pro</li><li>SSO, SCIM and custom approval policies</li><li>Private models and data residency</li><li>99.99% uptime SLA</li><li>A named engineer on call</li></ul>
+        <a class="btn btn-line btn-block" href="#cta">Talk to us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- the sums -->
+<section class="sec" style="padding-top:0" id="sums" data-hour="32.2" data-label="Do the sums">
+  <div class="wrap">
+    <div class="sums media night" data-film="/img/h2-night" data-pulse="1" data-focus="0.7" data-sums>
+      <img src="/img/h2-night.webp" srcset="/img/h2-night-m.webp 1100w, /img/h2-night.webp 1600w" sizes="(min-width: 1400px) 1280px, 92vw" alt="" loading="lazy" decoding="async">
+      <div class="sums-in">
+        <div class="sums-top">
+          <div>
+            <p class="mono" style="color:var(--lamp);margin-bottom:20px">Do the sums</p>
+            <h2 class="display" data-split>What the night costs you now.</h2>
+          </div>
+          <div class="stepper" role="group" aria-label="Team size">
+            <button type="button" data-step="-3" aria-label="Three fewer people">−</button>
+            <div><span class="doto" data-seats aria-live="polite">12</span><span class="mono">People</span></div>
+            <button type="button" data-step="3" aria-label="Three more people">+</button>
+          </div>
+        </div>
+        <div class="sums-cards">
+          <div class="sum glass"><p class="mono">Busywork a month</p><span class="doto" data-sum-hours>1,056</span><p>hours, at 4 a day each</p></div>
+          <div class="sum glass"><p class="mono">Nexora Pro a month</p><span class="doto">$<span data-sum-total>348</span></span><p>for the whole team</p></div>
+          <div class="sum sum-lamp"><p class="mono">Per hour handed over</p><span class="doto"><span data-sum-rate>33</span>¢</span><p>Overtime costs more than that.</p></div>
+        </div>
+      </div>
+    </div>
+    <p class="sums-note mono">Assumes 4 hours of busywork per person and 22 working days a month.</p>
+  </div>
+</section>
+
+<!-- every feature -->
+<section class="sec" style="padding-top:0" id="features" data-hour="32.35" data-label="Line by line">
+  <div class="wrap">
+    <div class="table-head">
+      <h2 class="display" data-split style="font-size:clamp(38px,4.6vw,68px)">Every plan, line by line.</h2>
+      <p class="mono" data-reveal>No feature hides behind “contact sales” except the ones that need a contract</p>
+    </div>
+    <div class="feat-scroll" data-reveal>
+      <table class="feat">
+        <thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">Starter</th><th scope="col" class="pro">Pro</th><th scope="col">Enterprise</th></tr></thead>
+        <tbody>
+          <tr class="grp"><td colspan="4">The shift</td></tr>
+          <tr><th scope="row">Agents on shift</th><td>2</td><td class="pro">All of them</td><td>All, plus your own</td></tr>
+          <tr><th scope="row">Workflows</th><td>5</td><td class="pro">Unlimited</td><td>Unlimited</td></tr>
+          <tr><th scope="row">Credits</th><td>1,000 a month</td><td class="pro">20,000 per seat</td><td>Pooled, custom</td></tr>
+          <tr><th scope="row">Morning brief</th><td>Email</td><td class="pro">Slack, email, wall display</td><td>Anywhere, by API</td></tr>
+          <tr class="grp"><td colspan="4">Connections</td></tr>
+          <tr><th scope="row">Integrations</th><td>20</td><td class="pro">500+</td><td>500+ and private</td></tr>
+          <tr><th scope="row">API and webhooks</th><td class="no">Not included</td><td class="pro">Yes</td><td>Yes</td></tr>
+          <tr class="grp"><td colspan="4">On the record</td></tr>
+          <tr><th scope="row">Audit log</th><td>7 days</td><td class="pro">1 year</td><td>Forever</td></tr>
+          <tr><th scope="row">Approvals before anything is sent</th><td>Yes</td><td class="pro">Yes</td><td>Custom policies</td></tr>
+          <tr><th scope="row">SSO and SCIM</th><td class="no">Not included</td><td class="pro no">Not included</td><td>Yes</td></tr>
+          <tr><th scope="row">Private models, data residency</th><td class="no">Not included</td><td class="pro no">Not included</td><td>Yes</td></tr>
+          <tr class="grp"><td colspan="4">When something breaks</td></tr>
+          <tr><th scope="row">Support</th><td>Community</td><td class="pro">Chat, 3 minute median</td><td>Named engineer</td></tr>
+          <tr><th scope="row">Uptime</th><td>Best effort</td><td class="pro">99.9%</td><td>99.99% SLA</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- billing questions -->
+<section class="sec" style="padding-top:0" id="money" data-hour="32.5" data-label="Money questions">
+  <div class="wrap">
+    <p class="sec-hour" data-reveal><span class="doto">08:30</span><span class="mono">Money questions</span></p>
+    <div class="money">
+      <div data-reveal><b>What is a credit?</b><p>One finished task: a reply drafted, a deal updated, a meeting written up. A failed task costs nothing.</p></div>
+      <div data-reveal><b>What happens after 14 nights?</b><p>You drop to Starter. Nothing is deleted and no card is charged, because we never asked for one.</p></div>
+      <div data-reveal><b>Any discounts?</b><p>Half price for startups under two years old and for registered nonprofits. Ask in chat.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 09:00 you're back -->
+<section class="cta day" id="cta" data-nav-flip="0.5" data-hour="33" data-label="You’re back">
+  <div class="cta-media media" data-film="/img/sunrise" data-pulse="0.5" data-focus-y="1">
+    <img src="/img/sunrise.webp" srcset="/img/sunrise-m.webp 1100w, /img/sunrise.webp 1920w" sizes="100vw" alt="Sunrise over a river and a city skyline, seen from a clear desk by the window." loading="lazy" decoding="async">
+  </div>
+  <div class="wrap cta-body">
+    <p class="sec-hour" data-reveal><span class="doto">09:00</span><span class="mono" style="color:var(--ink-2)">You’re back</span></p>
+    <h2 class="display" data-split>The first 14 nights<br>are on us.</h2>
+    <form class="signup" data-signup novalidate data-reveal>
+      <label class="sr" for="email">Work email</label>
+      <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+      <button class="btn btn-ink" type="submit" data-magnetic>Start tonight</button>
+    </form>
+    <p class="signup-note mono" data-reveal>14-day Pro trial · No card · Cancel any time</p>
+    <p class="signup-done" role="status"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFC940" stroke-width="3" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>You’re on tonight’s shift. Check your inbox for the keys.</span></p>
+  </div>
+</section>
+
+
+</main>
+
+<!--@footer-->
+
+<script type="module" src="/src/pricing.js"></script>
+</body>
+</html>

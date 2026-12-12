@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nexora: clock out, Nexora clocks in</title>
+<meta name="description" content="Nexora is the night shift for your busywork. Agents work your inbox, meetings, pipeline and reports while the office is dark, and hand you a brief in the morning.">
+<meta name="theme-color" content="#04060B">
+<meta property="og:title" content="Clock out. Nexora clocks in.">
+<meta property="og:description" content="The night shift for your busywork. By morning it's handled.">
+<meta property="og:image" content="/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=DM+Mono:wght@400;500&family=Doto:wght@600..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/img/h2-night.webp" imagesrcset="/img/h2-night-m.webp 1100w, /img/h2-night.webp 1600w" imagesizes="100vw">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body data-page="home" data-nav="night">
+<!--@nav hour="18:00" cta="#cta"-->
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav class="rail" aria-label="Jump to an hour"></nav>
+
+<main id="main">
+
+<!-- 18:00 the film -->
+<header class="hero night" id="top" data-hour="18" data-label="Clock out">
+  <div class="hero-media media" data-film="/img/h1-dusk,/img/h2-night,/img/h3-morning" data-film-styles="0,1" data-video="/video/hero" data-video-marks="0.1,2.85,9.05" data-pulse="0.25,1,0" data-focus="0.6">
+    <img src="/img/h2-night.webp" srcset="/img/h2-night-m.webp 1100w, /img/h2-night.webp 1600w" sizes="100vw" alt="An empty office at 2 a.m. Nobody is here and the monitors are glowing." fetchpriority="high" decoding="async">
+  </div>
+  <div class="hero-shade"></div>
+
+  <div class="wrap hero-body">
+    <div class="hero-copy">
+      <p class="hero-kicker mono"><i class="rec"></i><span data-scene-cap>02:14 · The agents are on shift</span></p>
+      <h1 class="display hero-h1" data-split>Clock out.<br><em>Nexora</em> clocks in.</h1>
+      <p class="lede" data-reveal>Agents that work your inbox, meetings, pipeline and reports while the office is dark. By morning it’s handled, and you get one brief: what was done, and the few things that need you.</p>
+      <div class="hero-cta" data-reveal>
+        <a class="btn btn-lamp" href="#cta" data-magnetic>Start tonight, free<svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <button class="btn btn-glass" type="button" data-trailer><svg width="12" height="12" viewBox="0 0 12 12" fill="#FFC940" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Watch the night · 0:18</button>
+      </div>
+    </div>
+
+    <div class="hero-cards" data-reveal>
+      <div class="hcard glass" data-scene="0">
+        <div class="hcard-head mono"><span>Left on the desk</span><span class="dusk">18:02</span></div>
+        <ul class="hlist">
+          <li><span>Unread emails</span><b>47</b></li>
+          <li><span>Calls with no notes</span><b>9</b></li>
+          <li><span>Stale deals</span><b>112</b></li>
+          <li class="due"><span>Weekly report</span><b>DUE 09:00</b></li>
+        </ul>
+      </div>
+      <div class="hcard glass is-on" data-scene="1">
+        <div class="hcard-head mono"><span>On shift</span><b><i></i>Live</b></div>
+        <ul class="hlog">
+          <li><time>21:10</time><span>inbox 312 triaged, 9 for you</span></li>
+          <li><time>23:47</time><span>notes 9 calls summarised</span></li>
+          <li><time>01:30</time><span>crm 112 deals brought up to date</span></li>
+          <li class="now"><time>02:14</time><span>report drafting, 6 of 8 sections</span></li>
+        </ul>
+        <div class="hcount mono"><span>Handled so far</span><b class="doto" data-hcount>1,031</b></div>
+      </div>
+      <div class="hcard hcard-day" data-scene="2">
+        <div class="hcard-head mono"><span>Morning brief</span><b>08:58</b></div>
+        <p class="brief-big">1,284 done.<br>4 need you.</p>
+        <ul class="hlist" style="margin-top:16px">
+          <li><span>Approve Lumina renewal reply</span><span class="ok">Review</span></li>
+          <li><span>Sign off weekly report</span><span class="ok">Review</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap timeline" data-timeline>
+    <div class="tl-track" role="slider" tabindex="0" aria-label="Scrub through the night" aria-valuemin="18" aria-valuemax="33" aria-valuenow="26" aria-valuetext="02:14">
+      <span class="tl-head"><b class="doto" data-tl-time>02:14</b></span>
+    </div>
+    <div class="tl-labels">
+      <button type="button" data-go="0"><span class="doto">18:00</span><span class="mono">You leave</span></button>
+      <span class="doto">21:00</span>
+      <span class="doto">00:00</span>
+      <button type="button" data-go="1"><span class="doto">02:00</span><span class="mono">Nexora works</span></button>
+      <span class="doto">06:00</span>
+      <button type="button" data-go="2"><span class="doto">09:00</span><span class="mono">You’re back</span></button>
+    </div>
+  </div>
+</header>
+
+<div class="logos" aria-label="Teams using Nexora">
+  <span class="logos-label mono">On shift tonight inside</span>
+  <div class="logos-run">
+    <div class="logos-set"><span class="lg-1">Vertex</span><span class="lg-2">Lumina</span><span class="lg-3">STACKWISE</span><span class="lg-4">orbitly</span><span class="lg-5">quantia</span><span class="lg-1">VOLTRA</span><span class="lg-6">helix</span><span class="lg-4">Polymath</span></div>
+    <div class="logos-set" aria-hidden="true"><span class="lg-1">Vertex</span><span class="lg-2">Lumina</span><span class="lg-3">STACKWISE</span><span class="lg-4">orbitly</span><span class="lg-5">quantia</span><span class="lg-1">VOLTRA</span><span class="lg-6">helix</span><span class="lg-4">Polymath</span></div>
+  </div>
+</div>
+
+<!-- 18:30 what you left behind -->
+<section class="sec problem night" id="problem" data-hour="18.5" data-label="Left behind">
+  <div class="wrap">
+    <div class="sec-split">
+      <div>
+        <p class="sec-hour" data-reveal><span class="doto dusk">18:30</span><span class="mono">What you left behind</span></p>
+        <h2 class="display" data-split>Work doesn’t finish at six. It waits for you.</h2>
+      </div>
+      <p class="lede" data-reveal>The average team runs on 93 apps. What falls between them is the tidying up: sorting, chasing, copying, summarising. It is still on the desk when you leave, and it is the first thing you see tomorrow.</p>
+    </div>
+
+    <div class="desk media" data-desk data-film="/img/desk" data-pulse="0.7" data-reveal>
+      <img src="/img/desk.webp" srcset="/img/desk-m.webp 1100w, /img/desk.webp 1920w" sizes="(max-width: 1400px) 100vw, 1400px" alt="A desk at night, covered in paper stacks, sticky notes and cold coffee, lit by one lamp." loading="lazy" decoding="async">
+      <button class="tag mono" type="button" style="--x:9%;--y:20%"><span class="tag-a">Report · due 09:00</span><span class="tag-b">Taken by Reports agent</span></button>
+      <button class="tag mono" type="button" style="--x:43%;--y:30%"><span class="tag-a">47 unread</span><span class="tag-b">Taken by Inbox agent</span></button>
+      <button class="tag mono" type="button" style="--x:70%;--y:44%"><span class="tag-a">9 calls · no notes</span><span class="tag-b">Taken by Meetings agent</span></button>
+      <button class="tag mono" type="button" style="--x:24%;--y:58%"><span class="tag-a">CRM · 112 stale deals</span><span class="tag-b">Taken by Pipeline agent</span></button>
+      <div class="desk-foot">
+        <div class="desk-stats">
+          <div><span class="doto" data-count="93">93</span><span class="mono">Apps per team</span></div>
+          <div><span class="doto"><span data-count="4">4</span> h</span><span class="mono">Lost between them, daily</span></div>
+        </div>
+        <p class="desk-note">Keep scrolling, or point at a tag. An agent claims it, and by the end of the section the desk is spoken for.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 21:00 the shift -->
+<section class="sec shift night" id="shift" data-hour="21" data-label="The shift">
+  <div class="wrap">
+    <p class="sec-hour" data-reveal><span class="doto">21:00</span><span class="mono">The shift · Four jobs before sunrise</span></p>
+    <h2 class="display" data-split>One night. Four jobs off your desk.</h2>
+
+    <div class="shift-stage">
+      <div class="shift-visual">
+        <div class="shift-frame media" data-film="/img/f1-inbox,/img/f2-meeting,/img/f3-files,/img/f4-print" data-film-styles="0,0,0" data-pulse="0.8,0.7,0.9,0.8" data-shift-film>
+          <img src="/img/f1-inbox.webp" alt="" loading="lazy" decoding="async">
+          <span class="doto shift-time" data-shift-time>21:10</span>
+          <span class="shift-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i></span>
+          <span class="rec-tag mono"><i></i>Rec · <span data-shift-cam>Inbox</span></span>
+        </div>
+      </div>
+
+      <div class="shift-jobs">
+        <article class="job is-on" data-time="21:10" data-cam="Inbox">
+          <img class="job-img" src="/img/f1-inbox-m.webp" alt="A mail room at night, one desk lamp over sorted stacks of letters." loading="lazy" decoding="async">
+          <p class="job-time doto">21:10</p>
+          <h3>312 emails in. Nine need you.</h3>
+          <p>Nexora reads everything that arrived, answers what it can from how you have replied before, files the rest and leaves you the few that need a person.</p>
+          <div class="ui">
+            <div class="ui-row"><span>Invoice 2291 from Lumina</span><span class="mono">Filed</span></div>
+            <div class="ui-row"><span>Re: onboarding dates</span><span class="mono">Replied</span></div>
+            <div class="ui-row is-you"><span>Renewal terms, needs a decision</span><span class="mono">For you</span></div>
+          </div>
+        </article>
+
+        <article class="job" data-time="23:47" data-cam="Meetings">
+          <img class="job-img" src="/img/f2-meeting-m.webp" alt="An empty glass meeting room at night, the screen still glowing." loading="lazy" decoding="async">
+          <p class="job-time doto">23:47</p>
+          <h3>Nine calls. Nine briefs.</h3>
+          <p>Each recording becomes decisions, owners and next steps, posted where your team already works.</p>
+          <div class="ui">
+            <div class="ui-head mono">Ops weekly · 52 min → 6 lines</div>
+            <div class="ui-notes">
+              <div><b>Decided</b>Move billing sync to Thursdays</div>
+              <div><b>Priya</b>Send revised quote to Lumina by Wed</div>
+              <div><b>Tom</b>Chase 3 unsigned contracts</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="job" data-time="01:30" data-cam="Pipeline">
+          <img class="job-img" src="/img/f3-files-m.webp" alt="A dark corridor of filing cabinets with one drawer open and glowing." loading="lazy" decoding="async">
+          <p class="job-time doto">01:30</p>
+          <h3>Every deal, brought up to date.</h3>
+          <p>Stale fields filled, owners assigned, risks flagged. By morning your CRM matches what actually happened.</p>
+          <div class="ui">
+            <table class="ui-table">
+              <thead><tr><th>Account</th><th>Stage</th><th>Owner</th></tr></thead>
+              <tbody>
+                <tr><td>Helix</td><td class="warm">Proposal</td><td>Priya</td></tr>
+                <tr><td>Orbitly</td><td class="risk">At risk, usage −42%</td><td>Tom</td></tr>
+                <tr><td>Quantia</td><td class="warm">Negotiation</td><td>Priya</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="job" data-time="03:15" data-cam="Reports">
+          <img class="job-img" src="/img/f4-print-m.webp" alt="A printer in a dark office feeding out one warm, lit page." loading="lazy" decoding="async">
+          <p class="job-time doto">03:15</p>
+          <h3>The weekly report, already written.</h3>
+          <p>Pulled from live numbers, written in your format and scheduled, so it lands before the first coffee.</p>
+          <div class="ui ui-report">
+            <div style="flex:1"><b style="font-family:var(--display);font-size:19px">Weekly ops report</b><div class="ln" style="width:100%"></div><div class="ln" style="width:82%"></div><div class="ln" style="width:64%"></div><div class="mono" style="color:var(--ink-3);margin-top:12px">Sends 07:00 → #exec</div></div>
+            <div class="bars" aria-hidden="true"><i style="height:38%"></i><i style="height:54%"></i><i style="height:46%"></i><i style="height:70%"></i><i style="height:100%"></i></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04:30 the handover -->
+<section class="sec handover night" id="handover" data-hour="28.5" data-label="The handover">
+  <div class="wrap">
+    <div class="sec-split">
+      <div>
+        <p class="sec-hour" data-reveal><span class="doto">04:30</span><span class="mono">The handover · Ten minutes, once</span></p>
+        <h2 class="display" data-split>Leave a note. That is the setup.</h2>
+      </div>
+      <p class="lede" data-reveal>No flowcharts and no prompt engineering. You hand work over the way you would to a colleague on the next shift.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step" data-reveal>
+        <span class="doto step-n">1</span>
+        <h3>Connect your stack</h3>
+        <p>Sign in to Gmail, Slack, HubSpot and 500 more. Read-only until you say otherwise.</p>
+        <div class="step-ui chips" data-chips><i>Gm</i><i>Sl</i><i>Hs</i><i>No</i><i>Li</i><i>+495</i></div>
+      </div>
+      <div class="step step-note" data-reveal>
+        <span class="doto step-n">2</span>
+        <h3>Leave a note</h3>
+        <p>Write what you want done, the way you would tell a colleague.</p>
+        <div class="step-ui"><p class="typed" data-typed="“Every Friday, turn this week’s sales calls into a one-page brief for the team.”" aria-label="Every Friday, turn this week’s sales calls into a one-page brief for the team."></p></div>
+      </div>
+      <div class="step" data-reveal>
+        <span class="doto step-n">3</span>
+        <h3>Read the morning brief</h3>
+        <p>Approve the first few runs. Once it is right, it runs every night and reports back.</p>
+        <div class="step-ui flow"><span>Fri 18:00</span><i></i><span class="is-on">Agent · brief</span><i></i><span>#sales</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05:15 on the record -->
+<section class="sec record night" id="record" data-hour="29.25" data-label="On the record">
+  <div class="wrap record-grid">
+    <div>
+      <p class="sec-hour" data-reveal><span class="doto">05:15</span><span class="mono">On the record</span></p>
+      <h2 class="display" data-split>Nothing happens in the dark.</h2>
+      <p class="lede" style="margin-top:28px" data-reveal>Every action is logged, replayable and tied to a permission you set. Anything that leaves the building waits for your OK.</p>
+      <div class="badges mono" data-reveal><span>SOC 2 Type II</span><span>GDPR</span><span>HIPAA</span><span>ISO 27001</span><span>SAML SSO</span></div>
+    </div>
+    <div class="audit" data-reveal data-audit>
+      <div class="audit-head mono"><span>Audit log · Tonight</span><b><i class="rec"></i>Rec</b></div>
+      <div class="audit-rows">
+        <div class="audit-row"><time>02:14:09</time><b>Reports</b><span>Drafted “Weekly ops report”</span><em>Auto</em></div>
+        <div class="audit-row waits"><time>02:14:31</time><b>Inbox</b><span>Reply to Lumina about renewal</span><em>Waits for you</em></div>
+        <div class="audit-row"><time>02:15:02</time><b>Pipeline</b><span>Updated 17 contacts in HubSpot</span><em>Auto</em></div>
+        <div class="audit-row"><time>02:15:40</time><b>Meetings</b><span>Posted summary to #sales</span><em>Auto</em></div>
+        <div class="audit-row"><time>02:16:12</time><b>Inbox</b><span>Filed 14 receipts to Finance</span><em>Auto</em></div>
+      </div>
+      <div class="audit-foot"><span id="ask-label">Ask before anything is sent outside the company</span><button class="switch" type="button" role="switch" aria-checked="true" aria-labelledby="ask-label"></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06:00 lights on -->
+<section class="sec lights night" id="lights" data-hour="30" data-label="Lights on">
+  <div class="wrap">
+    <p class="sec-hour" data-reveal><span class="doto">06:00</span><span class="mono">Lights on</span></p>
+    <h2 class="display" data-split style="max-width:11em">Every lit window is work that didn’t wait.</h2>
+    <div class="stats">
+      <div data-reveal><span class="doto"><span data-count="12000" data-sep>12,000</span>+</span><span class="mono">Teams with a night shift</span></div>
+      <div data-reveal><span class="doto"><span data-count="1.24" data-dec="2">1.24</span>M</span><span class="mono">Tasks handled last night</span></div>
+      <div data-reveal><span class="doto"><span data-count="87">87</span>%</span><span class="mono">Less manual work</span></div>
+      <div data-reveal><span class="doto"><span data-count="99.99" data-dec="2">99.99</span>%</span><span class="mono">Uptime SLA</span></div>
+    </div>
+  </div>
+  <canvas class="facade" data-facade aria-hidden="true"></canvas>
+</section>
+
+<!-- 07:00 compared -->
+<section class="sec compare night" id="compare" data-hour="31" data-label="Compared">
+  <div class="wrap compare-grid">
+    <div>
+      <p class="sec-hour" data-reveal><span class="doto">07:00</span><span class="mono">Compared</span></p>
+      <h2 class="display" data-split style="font-size:clamp(38px,4.6vw,68px)">What changes when the night shift starts.</h2>
+    </div>
+    <div class="cmp-scroll" data-reveal>
+      <table class="cmp">
+        <thead><tr><th scope="col"><span class="sr">Capability</span></th><th scope="col">Nexora</th><th scope="col">Legacy suites</th><th scope="col">Spreadsheets</th></tr></thead>
+        <tbody>
+          <tr><td>Agents that do the work, not suggest it</td><td>Yes</td><td>No</td><td>No</td></tr>
+          <tr><td>Integrations</td><td>500+</td><td>Limited</td><td>Copy and paste</td></tr>
+          <tr><td>Time to first workflow</td><td>10 minutes</td><td>Weeks</td><td>Hours, every time</td></tr>
+          <tr><td>Audit log for every action</td><td>Yes</td><td>Add-on</td><td>No</td></tr>
+          <tr><td>Works while you sleep</td><td>Yes</td><td>No</td><td>No</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 07:30 morning people -->
+<section class="sec people night" id="people" data-hour="31.5" data-label="Morning people">
+  <div class="people-media media" data-film="/img/dawn" data-pulse="0.6" data-focus="0.3" data-focus-y="0.6">
+    <img src="/img/dawn.webp" srcset="/img/dawn-m.webp 1100w, /img/dawn.webp 1920w" sizes="100vw" alt="An empty office at blue hour, one desk lamp still on, a thin line of sunrise behind the skyline." loading="lazy" decoding="async">
+  </div>
+  <div class="people-shade" aria-hidden="true"></div>
+  <div class="people-dim" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="sec-hour" data-reveal><span class="doto">07:30</span><span class="mono">Morning people</span></p>
+    <blockquote class="display quote" data-quote aria-live="polite">“We cut ops overhead by 60%. The bigger change is that nobody on my team dreads Monday anymore.”</blockquote>
+    <div class="quote-foot" data-reveal>
+      <div class="quote-tabs" role="tablist" aria-label="Customers">
+        <button class="quote-tab" type="button" role="tab" aria-selected="true" data-q="“We cut ops overhead by 60%. The bigger change is that nobody on my team dreads Monday anymore.”"><i>SR</i><span><b>Sarah Reynolds</b><small>VP Engineering, Lumina</small></span></button>
+        <button class="quote-tab" type="button" role="tab" aria-selected="false" data-q="“Month-end close was three late nights. Last month it was a Tuesday morning.”"><i>PP</i><span><b>Priya Patel</b><small>Head of Ops, Quantia</small></span></button>
+        <button class="quote-tab" type="button" role="tab" aria-selected="false" data-q="“We are six people. Nexora is the other six, and they never ask for equity.”"><i>DK</i><span><b>David Kim</b><small>Founder, Orbitly</small></span></button>
+      </div>
+      <a class="btn btn-glass" href="/customers" data-magnetic>Read their mornings<svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 08:00 pricing -->
+<section class="sec pricing day day-ground" id="pricing" data-hour="32" data-label="Pricing">
+  <div class="wrap">
+    <div class="price-head">
+      <div>
+        <p class="sec-hour" data-reveal><span class="doto">08:00</span><span class="mono">Pricing</span></p>
+        <h2 class="display" data-split>Less than a dollar a night.</h2>
+      </div>
+      <div class="seg" role="group" aria-label="Billing period" data-billing data-reveal>
+        <span class="seg-pill" aria-hidden="true"></span>
+        <button type="button" aria-pressed="true" data-period="m">Monthly</button>
+        <button type="button" aria-pressed="false" data-period="y">Yearly, 20% off</button>
+      </div>
+    </div>
+    <div class="plans">
+      <div class="plan" data-reveal>
+        <div class="punch mono"><span>Time card 01</span><span class="holes" aria-hidden="true"><i class="p"></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+        <p class="plan-name">Starter</p>
+        <p class="plan-sub">One night a week, to see what comes back.</p>
+        <p class="plan-price"><b class="display">$0</b><span>forever</span></p>
+        <p class="plan-note mono">Up to 3 people</p>
+        <ul><li>2 agents on shift</li><li>5 workflows</li><li>1,000 credits a month</li></ul>
+        <a class="btn btn-line btn-block" href="#cta">Start free</a>
+      </div>
+      <div class="plan plan-pro" data-reveal>
+        <div class="punch mono"><span>Time card 02 · Most teams</span><span class="holes" aria-hidden="true"><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i></span></div>
+        <p class="plan-name">Pro</p>
+        <p class="plan-sub">The full night shift, every night.</p>
+        <p class="plan-price"><b class="display">$<span data-price data-m="29" data-y="23">29</span></b><span>per seat, per month</span></p>
+        <p class="plan-note mono"><span data-bill>Billed monthly</span> · <span data-night>95</span>¢ a night</p>
+        <ul><li>Every agent, all night</li><li>Unlimited workflows</li><li>500+ integrations, API and webhooks</li></ul>
+        <a class="btn btn-lamp btn-block" href="#cta" data-magnetic>Try Pro for 14 nights</a>
+      </div>
+      <div class="plan" data-reveal>
+        <div class="punch mono"><span>Time card 03</span><span class="holes" aria-hidden="true"><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i></span></div>
+        <p class="plan-name">Enterprise</p>
+        <p class="plan-sub">Your building, your rules, your models.</p>
+        <p class="plan-price"><b class="display">Custom</b></p>
+        <p class="plan-note mono">From 100 seats</p>
+        <ul><li>SSO, SCIM and custom approvals</li><li>Private models, data residency</li><li>99.99% uptime SLA</li></ul>
+        <a class="btn btn-line btn-block" href="#cta">Talk to us</a>
+      </div>
+    </div>
+    <p style="margin-top:28px" data-reveal><a class="link" href="/pricing">Compare every feature</a></p>
+  </div>
+</section>
+
+<!-- 08:30 questions -->
+<section class="sec faq day day-ground" id="faq" data-hour="32.5" data-label="Questions" style="padding-top:0">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="sec-hour" data-reveal><span class="doto">08:30</span><span class="mono">Questions</span></p>
+      <h2 class="display" data-split style="font-size:clamp(38px,4.6vw,68px)">Before you hand over the keys.</h2>
+    </div>
+    <div data-faq data-reveal>
+      <div class="faq-item"><button class="faq-q" type="button" aria-expanded="true" aria-controls="fa1">Does it only work at night?<i></i></button><div class="faq-a" id="fa1"><div><p>No. Agents run around the clock, and you can trigger any of them on demand. Night is simply when you notice the difference.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa2">Do you train models on our data?<i></i></button><div class="faq-a" id="fa2"><div><p>Never. Your data is used to do your work and nothing else. Enterprise plans can run on private models inside your own cloud.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa3">Can an agent do something I didn’t approve?<i></i></button><div class="faq-a" id="fa3"><div><p>Not if you don’t want it to. Every agent starts read-only. You decide what it may send, change or delete, and anything outside those limits waits in your morning brief.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa4">How long does setup take?<i></i></button><div class="faq-a" id="fa4"><div><p>About ten minutes. Connect your tools, write a note describing the job, approve the first run. Most teams have something useful back the next morning.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa5">Can we cancel any time?<i></i></button><div class="faq-a" id="fa5"><div><p>Yes, from settings, in two clicks. You keep your logs and exports, and you drop back to the free plan.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa6">Do startups and nonprofits get a discount?<i></i></button><div class="faq-a" id="fa6"><div><p>Half price for startups under two years old and for registered nonprofits. Ask in chat and we will sort it the same day.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 09:00 you're back -->
+<section class="cta day" id="cta" data-nav-flip="0.5" data-hour="33" data-label="You’re back">
+  <div class="cta-media media" data-film="/img/sunrise" data-pulse="0.5" data-focus-y="1">
+    <img src="/img/sunrise.webp" srcset="/img/sunrise-m.webp 1100w, /img/sunrise.webp 1920w" sizes="100vw" alt="Sunrise over a river and a city skyline, seen from a clear desk by the window." loading="lazy" decoding="async">
+  </div>
+  <div class="wrap cta-body">
+    <p class="sec-hour" data-reveal><span class="doto">09:00</span><span class="mono" style="color:var(--ink-2)">You’re back</span></p>
+    <h2 class="display" data-split>Good morning.<br>It’s handled.</h2>
+    <form class="signup" data-signup novalidate data-reveal>
+      <label class="sr" for="email">Work email</label>
+      <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+      <button class="btn btn-ink" type="submit" data-magnetic>Start tonight</button>
+    </form>
+    <p class="signup-note mono" data-reveal>14-day Pro trial · No card · Cancel any time</p>
+    <p class="signup-done" role="status"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFC940" stroke-width="3" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>You’re on tonight’s shift. Check your inbox for the keys.</span></p>
+  </div>
+</section>
+
+</main>
+
+<!--@footer-->
+
+<dialog class="trailer" data-trailer-dialog aria-label="Watch the night, an 18 second film">
+  <button class="trailer-close" type="button" aria-label="Close">×</button>
+  <video controls playsinline preload="none" poster="/img/h2-night.webp" src="/video/night.mp4"></video>
+</dialog>
+
+<script type="module" src="/src/home.js"></script>
+</body>
+</html>
